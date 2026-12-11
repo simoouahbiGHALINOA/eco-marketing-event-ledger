@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-marketing-event-ledger",
+  "iv": "JNw2DRyh29c8KOVx",
+  "authTag": "sFRFaZWkMO4yLToi7df07Q",
+  "ciphertext": "0Kkb779AktxwRmw9yGvknSGsRlhBGn3SBbPa3W1ya95cX8jdUMs-Nct40OYsI1_fv2_Aw5VWW8PiAUTbMdsKrSEzOtOTPWETTDGonTmUVNlpN3lFgSA88NVka3wdmIHpbf_sYvnDfLfrtr0icCj1lyRiBv33tsAYWxl_h7WwkGodM6IQ5dkFaJeWRdh6YDM6twsKEA-IK3gqNhRzwxdLrlgkcsV3PCFN6EbPJXS4LD5uR4aVYoqrqbZmimzTdTHKRPH-fW3XxYNqiWeeUwiHyX0QURu-vukgt2V7H3ln_1LTJrY2SE8psgEqKdDdvC5_k1O-6NjEGx94562NOSOJC0NEKp043G_CiLeaO_dTNAY26yDy4y3P7HusxziMW6kFGGWdiWpRa94Djt2ZXg_6SygIvekSjTN3hNXyWEokL6nifqGJNg12jvEUkUdakm7RCjDJP7hjtkzG8zCF3eW4KSxv2aIst4v1lmY-aac1wKzbJgIgD1Bj94DVnF_eA3I9eq7NAbjaGH-c9zjBhfKkXFTbbCJ9h3kjSbFEChdgZIqv4uuit23cvrni2wo2P7Aq_kl4xfR5uzsbsQ6EJTkWJ-FK_FTWGOpcPumZ3c1QBpBibekbiLYcrra8QVVDM6JDx3M3pUE7o3cKQXVouMLgu1cqWOQHbXSL-qIYez0gPXRt8fKzBBHJfQWcL8v3y3qM6HocwpAUBnETCUC0Xb8U6ojYavAPalnZuqKdLYwcCK5J4VWPhV-u0jv7s98Od-k0764YrA",
+  "encryptedAt": "2026-12-11T09:48:36.880Z"
+}
